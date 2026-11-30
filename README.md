@@ -12,27 +12,28 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.svg">
-  <img alt="A map of experiments: projects plotted from interface to infrastructure and from practice to product and research. HealthLens and FairVision (AI/ML), SafeZone (backend), the btbt store and Noteify (full-stack), faizkhan.tech and Figma-to-code builds (frontend), plus small tools." src="assets/map-light.svg" width="100%">
+  <img alt="A map of experiments: projects plotted from interface to infrastructure and from practice to product and research. SafeZone (backend), FairVision (AI/ML), the btbt store and Noteify (full-stack), faizkhan.tech, the E-Portfolio Generator and Figma-to-code builds (frontend), plus small tools." src="assets/map-light.svg" width="100%">
 </picture>
 
 <br><br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/specimen-dark.svg">
-  <img alt="Specimen 01, currently building: HealthLens, an end-to-end healthcare ML playground with pandas, Polars, scikit-learn, XGBoost, PyTorch, SHAP, Hugging Face NER, FastAPI, PostgreSQL, React, MLflow and Docker Compose." src="assets/specimen-light.svg" width="100%">
+  <img alt="Specimen 01, featured build: SafeZone, a smart incident reporting platform with secure REST APIs in NestJS and TypeScript, PostgreSQL with Drizzle ORM, JWT authentication, role-based access control and Swagger/OpenAPI docs." src="assets/specimen-light.svg" width="100%">
 </picture>
 
-<p align="left"><sub><a href="https://github.com/ifaizk5/healthcare-ai">open the HealthLens repo →</a></sub></p>
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/bench-dark.svg">
-  <img alt="Also on the bench: btbt and beanThere MERN storefronts with a neo-brutalist UI, Noteify (MERN notes app from 10Pearls), faizkhan.tech, Figma-to-code builds of an NFT site, Rappi and neoFi, an Internee.pk landing page clone, and small tools." src="assets/bench-light.svg" width="100%">
+  <img alt="Also on the bench: btbt and beanThere MERN storefronts with a neo-brutalist UI, Noteify (MERN notes app from 10Pearls), faizkhan.tech, the E-Portfolio Generator, Figma-to-code builds of an NFT site, Rappi and neoFi, an Internee.pk landing page clone, and small tools." src="assets/bench-light.svg" width="100%">
 </picture>
 
 <p align="center"><sub>
   <a href="https://btbt.vercel.app">btbt store</a> ·
   <a href="https://github.com/ifaizk5/faiz-khan-mern-10pshine">Noteify</a> ·
   <a href="https://github.com/ifaizk5/portfolio">faizkhan.tech source</a> ·
+  <a href="https://github.com/ifaizk5/E-portfolio-generator-dev-">E-Portfolio Generator</a> ·
   <a href="https://ifaizk5.github.io/NFT_Site/">NFT site</a> ·
   <a href="https://ifaizk5.github.io/rappi/">Rappi</a> ·
   <a href="https://ifaizk5.github.io/neoFi/">neoFi</a> ·
@@ -59,7 +60,7 @@
 <details>
 <summary><sub>plain text</sub></summary>
 
-Faiz Khan is a software engineer from Pakistan (BS Software Engineering, SZABIST 2026) who works across interfaces, backends, machine learning and cloud deployment. Experience: ZETSOL Technologies (backend trainee engineer, NestJS and PostgreSQL), 10Pearls (MERN intern), Grands Digital (web development intern). Currently building HealthLens, a healthcare ML playground. Also: published research on Mixed Reality Compositing on Meta Quest 3, IT Officer for IEEE SZABIST, Aspire Leaders Program, 18 certifications.
+Faiz Khan is a software engineer from Pakistan (BS Software Engineering, SZABIST 2026) who works across interfaces, backends, machine learning and cloud deployment. Experience: ZETSOL Technologies (backend trainee engineer: 15+ REST API endpoints in NestJS, PostgreSQL and Drizzle ORM), 10Pearls (MERN intern: 8+ features shipped with 83% test coverage), Grands Digital (web development intern: 6+ responsive pages). Featured build: SafeZone, an incident reporting backend with JWT auth, RBAC and Swagger docs. Also: PSEB Freelancer Certification, published research on Mixed Reality Compositing on Meta Quest 3, IT Officer for IEEE SZABIST, Aspire Leaders Program, 18 certifications.
 
 Open to software engineering roles: [faizkhan.tech](https://faizkhan.tech) · [faizedu3@gmail.com](mailto:faizedu3@gmail.com) · [LinkedIn](https://www.linkedin.com/in/faizk5)
 

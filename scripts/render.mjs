@@ -119,9 +119,9 @@ ${phrases.map(([p, f, col], i) => `<text x="60" y="404" class="${f} tl" font-siz
 const AREA = { ai: ['AI / ML', 'blue'], full: ['full-stack', ACCENT.lime], front: ['frontend craft', ACCENT.pink], back: ['backend', ACCENT.amber] }
 // x: interface (0) → infrastructure (1); y: practice (0) → product & research (1)
 const projects = [
-  { n: 'HealthLens', c: 'ML · FastAPI · React', a: 'ai', x: 0.74, y: 0.92, r: 26 },
-  { n: 'FairVision', c: 'fairness research', a: 'ai', x: 0.56, y: 0.7, r: 19 },
-  { n: 'SafeZone', c: 'NestJS · PostgreSQL', a: 'back', x: 0.93, y: 0.5, r: 21 },
+  { n: 'SafeZone', c: 'NestJS · RBAC', a: 'back', x: 0.92, y: 0.98, r: 26 },
+  { n: 'FairVision', c: 'fairness research', a: 'ai', x: 0.66, y: 0.68, r: 20 },
+  { n: 'E-Portfolio Gen.', c: 'React · Vite · HTML export', a: 'front', x: 0.27, y: 0.58, r: 15 },
   { n: 'btbt store', c: 'MERN · neo-brutalist · live', a: 'full', x: 0.43, y: 0.86, r: 20 },
   { n: 'Noteify', c: 'MERN · Lexical · Vitest', a: 'full', x: 0.52, y: 0.42, r: 17 },
   { n: 'faizkhan.tech', c: 'React · GSAP · CI', a: 'front', x: 0.18, y: 0.78, r: 18 },
@@ -130,7 +130,7 @@ const projects = [
   { n: 'weather app', c: 'AccuWeather API', a: 'full', x: 0.62, y: 0.12, r: 11 },
   { n: 'UI patterns', c: 'uploader · forms', a: 'front', x: 0.13, y: 0.08, r: 10 },
 ]
-await writeSvg('map', 1200, 680, 'A map of experiments: projects plotted from interface to infrastructure and from practice to product and research. HealthLens and FairVision (AI/ML), SafeZone (backend), the btbt store and Noteify (full-stack), faizkhan.tech and Figma-to-code builds (frontend), plus small tools.', (c, t) => {
+await writeSvg('map', 1200, 680, 'A map of experiments: projects plotted from interface to infrastructure and from practice to product and research. SafeZone (backend), FairVision (AI/ML), the btbt store and Noteify (full-stack), faizkhan.tech, the E-Portfolio Generator and Figma-to-code builds (frontend), plus small tools.', (c, t) => {
   const X = (v) => 140 + v * 900, Y = (v) => 560 - v * 400
   const col = (a) => (AREA[a][1] === 'blue' ? c.blue : AREA[a][1])
   return `<rect width="1200" height="680" rx="28" fill="${c.panel}"/>
@@ -152,24 +152,25 @@ ${projects.map((p, i) => {
 ${Object.values(AREA).map(([l, cl], i) => `<circle cx="${60 + i * 190}" cy="648" r="7" fill="${cl === 'blue' ? c.blue : cl}"/><text x="${76 + i * 190}" y="653" class="M" font-size="15" fill="${c.soft}">${t('M', l)}</text>`).join('')}`
 })
 
-// ================================================================== 03 · specimen: HealthLens
+// ================================================================== 03 · specimen: SafeZone
 const spec = [
-  ['data', 'pandas · Polars'],
-  ['models', 'scikit-learn · XGBoost · PyTorch'],
-  ['explain', 'SHAP'],
-  ['language', 'Hugging Face NER'],
-  ['serve', 'FastAPI · PostgreSQL · React'],
-  ['track', 'MLflow · Docker Compose'],
+  ['api', 'NestJS · REST · TypeScript'],
+  ['data', 'PostgreSQL · Drizzle ORM'],
+  ['auth', 'JWT · role-based access'],
+  ['modules', 'incidents · users · roles'],
+  ['docs', 'Swagger / OpenAPI'],
+  ['tested', 'Postman · Git workflow'],
 ]
-await writeSvg('specimen', 1200, 470, 'Specimen 01, currently building: HealthLens, an end-to-end healthcare ML playground. Data with pandas and Polars, models with scikit-learn, XGBoost and PyTorch, SHAP explanations, Hugging Face NER, served with FastAPI, PostgreSQL and React, tracked with MLflow and Docker Compose.', (c, t, theme) => {
+await writeSvg('specimen', 1200, 470, 'Specimen 01, featured build: SafeZone, a smart incident reporting platform. Secure REST APIs in NestJS and TypeScript, PostgreSQL with Drizzle ORM, JWT authentication and role-based access control, incident, user and role modules, documented with Swagger/OpenAPI.', (c, t, theme) => {
   const fg = '#FFFFFF', sub = 'rgba(255,255,255,0.72)', bg = theme === 'dark' ? '#2440C7' : ACCENT.blue
-  const ecg = 'M60 330 H300 l12 -30 l14 60 l12 -80 l16 100 l12 -50 H560' // stays between the subtitle and the disclaimer
+  const route = 'M60 330 H220 l40 -40 H360 l40 40 H560' // a request path through the API, between the subtitle and the footnote
   return `<rect width="1200" height="470" rx="28" fill="${bg}"/>
-<text x="60" y="74" class="P" font-size="16" fill="${ACCENT.lime}">${t('P', 'SPECIMEN 01 · CURRENTLY BUILDING')}</text>
-<text x="54" y="196" class="G a" font-size="112" letter-spacing="-5" fill="${fg}" style="animation-name:up">${t('G', 'HealthLens')}</text>
-<text x="60" y="250" class="S a" font-size="40" fill="${sub}" style="animation-name:in;${d(0.3)}">${t('S', 'an end-to-end healthcare ML playground')}</text>
-<path d="${ecg}" fill="none" stroke="${ACCENT.lime}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" pathLength="1" stroke-dasharray="1" class="a" style="animation-name:draw;animation-duration:1.6s;${d(0.6)}" />
-<text x="60" y="436" class="M" font-size="14" fill="${sub}">${t('M', 'educational research demo · not a diagnostic tool')}</text>
+<text x="60" y="74" class="P" font-size="16" fill="${ACCENT.lime}">${t('P', 'SPECIMEN 01 · FEATURED BUILD')}</text>
+<text x="54" y="196" class="G a" font-size="112" letter-spacing="-5" fill="${fg}" style="animation-name:up">${t('G', 'SafeZone')}</text>
+<text x="60" y="250" class="S a" font-size="40" fill="${sub}" style="animation-name:in;${d(0.3)}">${t('S', 'a smart incident reporting platform')}</text>
+<path d="${route}" fill="none" stroke="${ACCENT.lime}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" pathLength="1" stroke-dasharray="1" class="a" style="animation-name:draw;animation-duration:1.6s;${d(0.6)}" />
+<circle cx="560" cy="330" r="9" fill="${ACCENT.lime}" class="a" style="animation-name:in;${d(2.1)}"/>
+<text x="60" y="436" class="M" font-size="14" fill="${sub}">${t('M', 'backend system · Jun – Jul 2026')}</text>
 <line x1="680" y1="110" x2="680" y2="420" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
 ${spec.map(([k, v], i) => `<g class="a" style="animation-name:up;${d(0.5 + i * 0.1)}"><text x="720" y="${150 + i * 46}" class="M" font-size="15" fill="${ACCENT.lime}">${t('M', k)}</text><text x="830" y="${150 + i * 46}" class="g" font-size="21" fill="${fg}">${t('g', v)}</text></g>`).join('\n')}`
 })
@@ -179,11 +180,12 @@ const bench = [
   ['btbt / beanThere', 'MERN storefronts, neo-brutalist UI', 'live'],
   ['Noteify', 'MERN notes · Lexical editor · Vitest', '10Pearls'],
   ['faizkhan.tech', 'React · TypeScript · GSAP · CI', 'live'],
+  ['E-Portfolio Generator', 'React · Vite · export to HTML', 'tool'],
   ['Figma → code', 'NFT site · Rappi · neoFi', 'live'],
   ['Internee.pk clone', 'responsive landing page', 'internship'],
   ['little tools', 'chat UI · weather · uploader · forms', 'practice'],
 ]
-await writeSvg('bench', 1200, 120 + bench.length * 52 + 70, 'Also on the bench: btbt and beanThere MERN storefronts with a neo-brutalist UI (live), Noteify (MERN notes app from 10Pearls), faizkhan.tech (live), Figma-to-code builds of an NFT site, Rappi and neoFi (live), an Internee.pk landing page clone, and small tools: chat UI, weather app, file uploader and multi-step forms.', (c, t) => {
+await writeSvg('bench', 1200, 120 + bench.length * 52 + 70, 'Also on the bench: btbt and beanThere MERN storefronts with a neo-brutalist UI (live), Noteify (MERN notes app from 10Pearls), faizkhan.tech (live), the E-Portfolio Generator (React app that exports a portfolio as HTML), Figma-to-code builds of an NFT site, Rappi and neoFi (live), an Internee.pk landing page clone, and small tools: chat UI, weather app, file uploader and multi-step forms.', (c, t) => {
   const H = 120 + bench.length * 52 + 70
   const dots = (x1, x2, y) => `<line x1="${x1}" y1="${y}" x2="${x2}" y2="${y}" stroke="${c.soft}" stroke-width="2" stroke-dasharray="1 7" stroke-linecap="round"/>`
   return `<rect x="150" y="0" width="900" height="${H}" fill="${c.panel}"/>
