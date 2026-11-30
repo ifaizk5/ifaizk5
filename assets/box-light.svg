@@ -14,7 +14,7 @@
 <text x="556" y="190" class="g" font-size="15" fill="#141414" text-anchor="end">% by bytes</text>
 <line x1="84" y1="202" x2="556" y2="202" stroke="#141414" stroke-width="1.5"/>
 <text x="84" y="232" class="g" font-size="20" fill="#141414">JavaScript</text>
-<rect x="310" y="217" width="81.9" height="14" fill="#141414" class="a tl" style="animation-name:grow;animation-delay:0.2s"/>
+<rect x="310" y="217" width="81.7" height="14" fill="#141414" class="a tl" style="animation-name:grow;animation-delay:0.2s"/>
 <text x="556" y="232" class="G" font-size="20" fill="#141414" text-anchor="end">45%</text>
 <line x1="84" y1="244" x2="556" y2="244" stroke="#141414" stroke-width="1.5"/>
 <text x="84" y="274" class="g" font-size="20" fill="#141414">CSS</text>
@@ -26,7 +26,7 @@
 <text x="556" y="316" class="G" font-size="20" fill="#141414" text-anchor="end">14%</text>
 <line x1="84" y1="328" x2="556" y2="328" stroke="#141414" stroke-width="1.5"/>
 <text x="84" y="358" class="g" font-size="20" fill="#141414">TypeScript</text>
-<rect x="310" y="343" width="16.0" height="14" fill="#141414" class="a tl" style="animation-name:grow;animation-delay:0.44s"/>
+<rect x="310" y="343" width="16.2" height="14" fill="#141414" class="a tl" style="animation-name:grow;animation-delay:0.44s"/>
 <text x="556" y="358" class="G" font-size="20" fill="#141414" text-anchor="end">9%</text>
 <line x1="84" y1="370" x2="556" y2="370" stroke="#141414" stroke-width="1.5"/>
 <text x="84" y="400" class="g" font-size="20" fill="#141414">Rust</text>
