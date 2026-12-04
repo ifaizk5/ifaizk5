@@ -1,3 +1,7 @@
+<a href="https://github.com/erkamyaman/rust-anything/commits?author=ifaizk5">
+  <img src="https://raw.githubusercontent.com/erkamyaman/rust-anything/contributors/ifaizk5/badge.svg" alt="Rust Anything: Contributor" width="300">
+</a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <img alt="Faiz Khan, a software engineer who builds interfaces, designs backends, trains models and ships to the cloud. Pakistan. Open to software engineering roles." src="assets/hero-light.svg" width="100%">
