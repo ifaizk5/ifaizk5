@@ -1,6 +1,7 @@
 // Renders every SVG plate in assets/ for the profile README, in light and dark.
-// Static plates come from the data below; the build log and the "back of the box" label are rebuilt from
-// live GitHub data (GITHUB_TOKEN). The daily workflow runs this, so if a run fails the last SVGs stay up.
+// Static plates come from the data below; the open source plate and README table, the build log and the
+// "back of the box" label are rebuilt from live GitHub data (GITHUB_TOKEN). The weekly workflow runs this,
+// so if a run fails the last SVGs and README stay up.
 //
 //   GITHUB_TOKEN=... node scripts/render.mjs
 import fs from 'node:fs'
@@ -201,6 +202,97 @@ ${dots(200 + n.length * 12.5 + 16, 836, y - 6)}
 }).join('\n')}`
 })
 
+// ================================================================== 04b · open source (live)
+// Every pull request to a repository someone else owns, from GitHub search (it returns up to 1000).
+const OSS_QUERY = `is:pr author:${LOGIN} -user:${LOGIN}`
+const prs = []
+for (let after = null; ; ) {
+  const page = await gh(`{ search(query: "${OSS_QUERY}", type: ISSUE, first: 100${after ? `, after: "${after}"` : ''}) {
+    pageInfo { hasNextPage endCursor }
+    nodes { ... on PullRequest { number title url state merged mergedAt additions deletions
+      repository { nameWithOwner url stargazerCount primaryLanguage { name } } } }
+  } }`, true)
+  prs.push(...page.search.nodes)
+  if (!page.search.pageInfo.hasNextPage) break
+  after = page.search.pageInfo.endCursor
+}
+const { search: filedIssues } = await gh(`{ search(query: "is:issue author:${LOGIN} -user:${LOGIN}", type: ISSUE, first: 1) { issueCount } }`, true)
+
+const merged = prs.filter((p) => p.merged).sort((a, b) => new Date(b.mergedAt) - new Date(a.mergedAt))
+const inReview = prs.filter((p) => p.state === 'OPEN')
+const closedUnmerged = prs.length - merged.length - inReview.length
+const ossProjects = Object.values(
+  prs.reduce((acc, p) => {
+    const r = (acc[p.repository.nameWithOwner] ??= { ...p.repository, merged: [], open: 0 })
+    if (p.merged) r.merged.push(p)
+    if (p.state === 'OPEN') r.open++
+    return acc
+  }, {}),
+)
+  .filter((r) => r.merged.length || r.open)
+  .sort((a, b) => b.merged.length - a.merged.length || b.open - a.open || b.stargazerCount - a.stargazerCount)
+const mergedInto = ossProjects.filter((r) => r.merged.length)
+const stars = mergedInto.reduce((s, r) => s + r.stargazerCount, 0)
+const added = merged.reduce((s, p) => s + p.additions, 0)
+const deleted = merged.reduce((s, p) => s + p.deletions, 0)
+const mergeRate = merged.length / Math.max(1, merged.length + closedUnmerged)
+const ossLangs = Object.entries(
+  merged.reduce((acc, p) => ((acc[p.repository.primaryLanguage?.name ?? 'other'] = (acc[p.repository.primaryLanguage?.name ?? 'other'] ?? 0) + 1), acc), {}),
+).sort((a, b) => b[1] - a[1])
+
+const kilo = (n) => (n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 : 1)}k` : String(n))
+// Running total of merges, one point per day from the day before the first merge (or two weeks back) to today.
+const DAY = 864e5
+const firstDay = Math.min(NOW - 14 * DAY, merged.length ? new Date(merged.at(-1).mergedAt.slice(0, 10)) - DAY : Infinity)
+const span = Math.ceil((NOW - firstDay) / DAY)
+const runningTotal = Array.from({ length: span + 1 }, (_, i) => merged.filter((p) => new Date(p.mergedAt) < firstDay + (i + 1) * DAY).length)
+const shortDate = (date) => date.toLocaleString('en', { month: 'short', day: 'numeric', timeZone: 'UTC' }).toLowerCase()
+const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`
+const ossSummary = [
+  `${inReview.length} in review`,
+  `${Math.round(mergeRate * 100)}% of decided PRs merged`,
+  filedIssues.issueCount ? plural(filedIssues.issueCount, 'issue') + ' filed' : '',
+  `mostly ${ossLangs.slice(0, 3).map(([k]) => k).join(', ')}`,
+].filter(Boolean)
+const topProjects = mergedInto.slice(0, 6)
+const today = NOW.toISOString().slice(0, 10)
+
+await writeSvg('oss', 1200, 700, `Open source, updated ${today}: ${merged.length} pull requests merged into ${mergedInto.length} projects with ${kilo(stars)} stars between them, ${inReview.length} more in review, +${added} and -${deleted} lines. Most merged: ${topProjects.map((r) => `${r.nameWithOwner} (${r.merged.length})`).join(', ')}.`, (c, t) => {
+  const stat = (x, value, label, i) => `<g class="a" style="animation-name:up;${d(0.2 + i * 0.1)}"><text x="${x}" y="250" class="G" font-size="64" letter-spacing="-2" fill="${c.ink}">${t('G', value)}</text>
+<text x="${x}" y="282" class="M" font-size="15" fill="${c.soft}">${t('M', label)}</text></g>`
+  const cx = (i) => 60 + (i / span) * 460
+  const cy = (v) => 610 - (v / Math.max(1, merged.length)) * 180
+  const line = runningTotal.map((v, i) => `${i ? 'L' : 'M'}${cx(i).toFixed(1)} ${cy(v).toFixed(1)}`).join(' ')
+  const maxRepo = Math.max(1, ...topProjects.map((r) => r.merged.length))
+  return `<rect width="1200" height="700" rx="28" fill="${c.panel}"/>
+<text x="60" y="74" class="P" font-size="16" fill="${c.soft}">${t('P', 'PLATE 02 · OPEN SOURCE')}</text>
+<text x="1140" y="74" class="M" font-size="15" fill="${c.soft}" text-anchor="end">${t('M', `live · updated ${today}`)}</text>
+<text x="60" y="150" class="S a" font-size="62" fill="${c.ink}" style="animation-name:up">${t('S', 'merged upstream')}</text>
+<rect x="56" y="196" width="${String(merged.length).length * 40 + 16}" height="64" fill="${ACCENT.lime}" class="a tl" style="animation-name:grow;${d(0.15)}"/>
+${stat(64, String(merged.length), 'pull requests merged', 0)}
+${stat(340, String(mergedInto.length), 'projects', 1)}
+${stat(560, `${kilo(stars)}★`, 'stars between them', 2)}
+${stat(840, `+${kilo(added)}`, `lines added, -${kilo(deleted)} removed`, 3)}
+<text x="64" y="330" class="M" font-size="15" fill="${c.ink}">${t('M', ossSummary.join(' · '))}</text>
+<line x1="60" y1="360" x2="1140" y2="360" stroke="${c.line}" stroke-width="1.5"/>
+<text x="60" y="404" class="P" font-size="14" fill="${c.soft}">${t('P', 'MERGED SO FAR')}</text>
+<path d="${line} L${cx(span)} 610 L60 610 Z" fill="${c.blue}" opacity=".16"/>
+<path d="${line}" fill="none" stroke="${c.blue}" stroke-width="3" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" class="a" style="animation-name:draw;animation-duration:1.6s;${d(0.3)}"/>
+<circle cx="${cx(span)}" cy="${cy(merged.length)}" r="6" fill="${c.blue}"/>
+<line x1="60" y1="610" x2="520" y2="610" stroke="${c.line}" stroke-width="1.5"/>
+<text x="60" y="636" class="M" font-size="12" fill="${c.soft}">${t('M', shortDate(new Date(firstDay)))}</text>
+<text x="520" y="636" class="M" font-size="12" fill="${c.soft}" text-anchor="end">${t('M', 'today')}</text>
+<text x="600" y="404" class="P" font-size="14" fill="${c.soft}">${t('P', 'MOST MERGED')}</text>
+${topProjects.map((r, i) => {
+  const y = 446 + i * 34
+  return `<g class="a" style="animation-name:in;${d(0.4 + i * 0.08)}"><text x="600" y="${y}" class="g" font-size="17" fill="${c.ink}">${t('g', r.nameWithOwner.split('/')[1])}</text>
+<rect x="790" y="${y - 13}" width="${((r.merged.length / maxRepo) * 230).toFixed(1)}" height="14" fill="${ACCENT.pink}" class="a tl" style="animation-name:grow;${d(0.5 + i * 0.08)}"/>
+<text x="${(800 + (r.merged.length / maxRepo) * 230).toFixed(1)}" y="${y}" class="M" font-size="14" fill="${c.ink}">${t('M', String(r.merged.length))}</text>
+<text x="1140" y="${y}" class="M" font-size="14" fill="${c.soft}" text-anchor="end">${t('M', `${kilo(r.stargazerCount)}★`)}</text></g>`
+}).join('\n')}
+<text x="60" y="676" class="M" font-size="13" fill="${c.soft}">${t('M', 'pull requests to repositories I do not own · recalculated weekly from the GitHub API')}</text>`
+})
+
 // ================================================================== 05 · build log (live)
 // Latest commits by the user across the most recently pushed repos (no merges, no bot refreshes).
 const commits = live.user.recent.nodes
@@ -282,7 +374,7 @@ ${top.map(([k, p], i) => {
 <text x="${lx + lw - 24}" y="${y}" class="G" font-size="20" fill="${c.ink}" text-anchor="end">${t('G', `${(p * 100).toFixed(0)}%`)}</text>`
 }).join('\n')}
 <rect x="${lx + 24}" y="${232 + top.length * 42 - 22}" width="${lw - 48}" height="6" fill="${c.ink}"/>
-<text x="${lx + 24}" y="${232 + top.length * 42 + 12}" class="M" font-size="12" fill="${c.ink}">${t('M', `Recalculated daily from the GitHub API. ${NOW.toISOString().slice(0, 10)}`)}</text>
+<text x="${lx + 24}" y="${232 + top.length * 42 + 12}" class="M" font-size="12" fill="${c.ink}">${t('M', `Recalculated weekly from the GitHub API. ${NOW.toISOString().slice(0, 10)}`)}</text>
 <text x="660" y="92" class="S" font-size="44" fill="${c.ink}">${t('S', 'also inside')}</text>
 ${stickers.map(([k, l1, l2, col, rot], i) => {
   const x = 660 + (i % 2) * 250, y = 140 + Math.floor(i / 2) * 210
@@ -303,3 +395,30 @@ await writeSvg('signoff', 1200, 300, 'Say hello: faizkhan.tech. Open to software
 <text x="1140" y="200" class="M" font-size="16" fill="${c.soft}" text-anchor="end">${t('M', 'open to software engineering roles')}</text>
 <text x="1140" y="226" class="M" font-size="16" fill="${c.soft}" text-anchor="end">${t('M', 'frontend · backend · cloud')}</text>
 <text x="60" y="276" class="P" font-size="14" fill="${c.soft}">${t('P', 'END OF PLATES · THANKS FOR SCROLLING')}</text>`)
+
+// ================================================================== README: open source table (live)
+// Rewrites the text between the oss markers, so the numbers stay readable and every project is a link.
+const cell = (s) => String(s).replaceAll('|', '\|')
+const prLink = (p) => `[#${p.number}](${p.url}) ${cell(p.title.length > 70 ? p.title.slice(0, 69) + '…' : p.title)}`
+const search = (repo) => `https://github.com/${repo}/pulls?q=is%3Apr+author%3A${LOGIN}`
+const ossMarkdown = `<!-- oss:start -->
+**${merged.length} pull requests merged into ${mergedInto.length} projects** with ${kilo(stars)}★ between them, and ${inReview.length} more in review. [See them all](https://github.com/search?type=pullrequests&q=${encodeURIComponent(OSS_QUERY)}).
+
+| Project | ★ | Merged | In review | Latest merged |
+|:--|--:|--:|--:|:--|
+${ossProjects.map((r) => `| [${r.nameWithOwner}](${search(r.nameWithOwner)}) | ${kilo(r.stargazerCount)} | ${r.merged.length} | ${r.open || ''} | ${r.merged[0] ? `${prLink(r.merged[0])}` : ''} |`).join('\n')}
+
+<details>
+<summary>Latest merged pull requests</summary>
+
+${merged.slice(0, 12).map((p) => `- ${p.mergedAt.slice(0, 10)} · ${p.repository.nameWithOwner} ${prLink(p)}`).join('\n')}
+
+</details>
+
+<sub>Updated ${today} by a weekly GitHub Action. +${added} / -${deleted} lines merged · ${ossSummary.slice(1, -1).join(' · ')}.</sub>
+<!-- oss:end -->`
+const readmePath = path.join(ROOT, 'README.md')
+const readme = fs.readFileSync(readmePath, 'utf8')
+if (!/<!-- oss:start -->[\s\S]*<!-- oss:end -->/.test(readme)) throw new Error('README.md has no oss markers')
+fs.writeFileSync(readmePath, readme.replace(/<!-- oss:start -->[\s\S]*<!-- oss:end -->/, () => ossMarkdown))
+console.log(`README.md: ${merged.length} merged, ${inReview.length} in review`)

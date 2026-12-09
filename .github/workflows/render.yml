@@ -1,10 +1,10 @@
-# Regenerates the README plates daily from live GitHub data (build log, language label).
-# If a run fails, the previously committed SVGs stay in place, so the README never breaks.
+# Regenerates the README plates and the open source table weekly from live GitHub data.
+# If a run fails, the previously committed files stay in place, so the README never breaks.
 name: render profile
 
 on:
   schedule:
-    - cron: '17 3 * * *'
+    - cron: '17 3 * * 1' # Mondays, 03:17 UTC
   workflow_dispatch:
   push:
     branches: [main]
@@ -26,9 +26,9 @@ jobs:
       - run: node scripts/render.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Commit changed plates
+      - name: Commit changed plates and README
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets
+          git add assets README.md
           git diff --cached --quiet || (git commit -m "Refresh live plates" && git push)
