@@ -1,0 +1,49 @@
+{
+  "updated": "2026-12-10",
+  "merged": 44,
+  "projects": 16,
+  "latest": [
+    {
+      "repo": "suchnsuch/Tangent",
+      "number": 516,
+      "title": "Make the unit and integration tests pass on Windows",
+      "href": "https://github.com/suchnsuch/Tangent/pull/516",
+      "mergedAt": "2026-12-10"
+    },
+    {
+      "repo": "raven-clown/transponder",
+      "number": 341,
+      "title": "Label queue waits by how they ended",
+      "href": "https://github.com/raven-clown/transponder/pull/341",
+      "mergedAt": "2026-12-10"
+    },
+    {
+      "repo": "raven-clown/transponder",
+      "number": 334,
+      "title": "GET /v1/models/{model} for the SDKs' models.retrieve",
+      "href": "https://github.com/raven-clown/transponder/pull/334",
+      "mergedAt": "2026-12-10"
+    },
+    {
+      "repo": "Cloudinvoke/libunftp",
+      "number": 654,
+      "title": "Leave EPSV out of FEAT in pooled listener mode",
+      "href": "https://github.com/Cloudinvoke/libunftp/pull/654",
+      "mergedAt": "2026-12-10"
+    },
+    {
+      "repo": "aunefyren/poenskelisten",
+      "number": 222,
+      "title": "Refuse password resets for single sign-on accounts",
+      "href": "https://github.com/aunefyren/poenskelisten/pull/222",
+      "mergedAt": "2026-12-09"
+    },
+    {
+      "repo": "skudra-go/ant",
+      "number": 414,
+      "title": "Say to drop the table from a rename's new column name",
+      "href": "https://github.com/skudra-go/ant/pull/414",
+      "mergedAt": "2026-12-09"
+    }
+  ]
+}

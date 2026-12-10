@@ -1,10 +1,11 @@
-# Regenerates the README plates and the open source table weekly from live GitHub data.
+# Regenerates the README plates, the open source table and assets/oss.json every two weeks from live GitHub data.
+# faizkhan.tech syncs from assets/oss.json an hour later, so the site and this README show the same numbers.
 # If a run fails, the previously committed files stay in place, so the README never breaks.
 name: render profile
 
 on:
   schedule:
-    - cron: '17 3 * * 1' # Mondays, 03:17 UTC
+    - cron: '17 3 * * 1' # Mondays, 03:17 UTC; the first step lets every other one through
   workflow_dispatch:
   push:
     branches: [main]
@@ -17,16 +18,31 @@ jobs:
   render:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      # Cron has no "every two weeks", so scheduled runs go ahead only in even weeks counted from the Unix epoch.
+      # faizkhan.tech's sync uses the same rule, so both run on the same Mondays. Manual and push runs always go ahead.
+      - name: Check this is a sync week
+        id: due
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ] || [ $(( $(date +%s) / 604800 % 2 )) -eq 0 ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Odd week: skipping until next Monday."
+          fi
+      - if: steps.due.outputs.run == 'true'
+        uses: actions/checkout@v4
+      - if: steps.due.outputs.run == 'true'
+        uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
-      - run: node scripts/render.mjs
+      - if: steps.due.outputs.run == 'true'
+        run: npm ci
+      - if: steps.due.outputs.run == 'true'
+        run: node scripts/render.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Commit changed plates and README
+      - name: Commit changed plates, data and README
+        if: steps.due.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
