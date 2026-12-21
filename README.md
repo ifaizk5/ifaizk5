@@ -10,7 +10,7 @@
 <p>
   I build web products end to end: React and TypeScript on the front, Node.js, NestJS and PostgreSQL on the back,
   and I like shipping them all the way to production. When I'm not building my own things, I'm fixing bugs in other
-  people's: <b>44 of my pull requests</b> have been merged into <b>16 open source projects</b> so far.
+  people's: <b>127 of my pull requests</b> have been merged into <b>31 open source projects</b> so far.
   I'm based in Pakistan and <b>open to software engineering roles</b>.
 </p>
 
@@ -59,51 +59,70 @@
 
 <p>
   I pick real bugs in projects I use, reproduce them, fix them with the smallest change that works and add a test that
-  proves it. Maintainers have merged <b>44 pull requests</b> from me into <b>16 projects</b>
-  with <b>46k GitHub stars</b> between them, and <b>94%</b> of my decided pull requests were merged.
+  proves it. Maintainers have merged <b>127 pull requests</b> from me into <b>31 projects</b>
+  with <b>81k GitHub stars</b> between them, and <b>97%</b> of my decided pull requests were merged.
 </p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img alt="Open source: 44 pull requests merged into 16 projects with 46k stars between them. Most merged: rust-anything (13), agent-beacon (7), transponder (5), vtk-js (3), libunftp (3)." src="assets/oss-light.svg" width="100%">
+  <img alt="Open source: 127 pull requests merged into 31 projects with 81k stars between them. Most merged: stellar-agent-wallet (17), rust-anything (15), libunftp (11), memtomem (10), oshi (8)." src="assets/oss-light.svg" width="100%">
 </picture>
 
 **Latest merged pull requests**
 
-- **suchnsuch/Tangent** [#516](https://github.com/suchnsuch/Tangent/pull/516) Make the unit and integration tests pass on Windows
-- **raven-clown/transponder** [#341](https://github.com/raven-clown/transponder/pull/341) fix(server): label queue waits by how they ended
-- **raven-clown/transponder** [#334](https://github.com/raven-clown/transponder/pull/334) feat(server): GET /v1/models/{model} for the SDKs' models.retrieve
-- **Cloudinvoke/libunftp** [#654](https://github.com/Cloudinvoke/libunftp/pull/654) Leave EPSV out of FEAT in pooled listener mode
-- **aunefyren/poenskelisten** [#222](https://github.com/aunefyren/poenskelisten/pull/222) fix: refuse password resets for single sign-on accounts
+- **vavallee/bindery** [#4567](https://github.com/vavallee/bindery/pull/4567) fix(db): refuse a staged restore with a write-ahead log beside it (#4…
+- **ekzhu/datasketch** [#426](https://github.com/ekzhu/datasketch/pull/426) Reject nonpositive sample size in WeightedMinHashGenerator
+- **vavallee/bindery** [#4545](https://github.com/vavallee/bindery/pull/4545) fix(books): keep Type and Status visible in the table at laptop width…
+- **stackshy/cloudemu** [#1849](https://github.com/stackshy/cloudemu/pull/1849) fix(aws-sqs): return queue URLs on the endpoint the client used
+- **Soneso/stellar-agent-wallet** [#1166](https://github.com/Soneso/stellar-agent-wallet/pull/1166) Treat only contract error 3000 as a missing context rule
 
 <details>
-<summary><b>Every project I've contributed to (23)</b></summary>
+<summary><b>Every project I've contributed to (42)</b></summary>
 
 | Project | Language | ★ | Merged | In review |
 |:--|:--|--:|--:|--:|
-| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 16k | 13 |  |
-| [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 4.4k | 7 |  |
-| [raven-clown/transponder](https://github.com/raven-clown/transponder/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 8 | 5 |  |
+| [Soneso/stellar-agent-wallet](https://github.com/Soneso/stellar-agent-wallet/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 9 | 17 |  |
+| [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 18k | 15 |  |
+| [Cloudinvoke/libunftp](https://github.com/Cloudinvoke/libunftp/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 221 | 11 |  |
+| [memtomem/memtomem](https://github.com/memtomem/memtomem/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 26 | 10 |  |
+| [oshi/oshi](https://github.com/oshi/oshi/pulls?q=is%3Apr+author%3Aifaizk5) | Java | 5.3k | 8 |  |
+| [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 4.5k | 7 |  |
+| [vavallee/bindery](https://github.com/vavallee/bindery/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 644 | 7 |  |
+| [neul-labs/m9m](https://github.com/neul-labs/m9m/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 33 | 6 |  |
+| [l0ng-ai/java-analyzer](https://github.com/l0ng-ai/java-analyzer/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 83 | 5 |  |
+| [raven-clown/transponder](https://github.com/raven-clown/transponder/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 9 | 5 |  |
+| [skudra-go/ant](https://github.com/skudra-go/ant/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 153 | 4 |  |
 | [Kitware/vtk-js](https://github.com/Kitware/vtk-js/pulls?q=is%3Apr+author%3Aifaizk5) | JavaScript | 1.6k | 3 | 3 |
-| [Cloudinvoke/libunftp](https://github.com/Cloudinvoke/libunftp/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 221 | 3 |  |
-| [suchnsuch/Tangent](https://github.com/suchnsuch/Tangent/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 591 | 2 |  |
-| [prapaa-ai/agav](https://github.com/prapaa-ai/agav/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 207 | 2 |  |
-| [skudra-go/ant](https://github.com/skudra-go/ant/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 130 | 1 | 3 |
+| [oasdiff/oasdiff](https://github.com/oasdiff/oasdiff/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 1.5k | 3 | 2 |
+| [getsotto/sotto-access](https://github.com/getsotto/sotto-access/pulls?q=is%3Apr+author%3Aifaizk5) | Java | 11 | 3 | 1 |
+| [OpsiMate/OpsiMate](https://github.com/OpsiMate/OpsiMate/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 319 | 3 |  |
+| [prapaa-ai/agav](https://github.com/prapaa-ai/agav/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 211 | 3 |  |
+| [stackshy/cloudemu](https://github.com/stackshy/cloudemu/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 235 | 2 | 2 |
+| [suchnsuch/Tangent](https://github.com/suchnsuch/Tangent/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 596 | 2 |  |
+| [getsotto/sotto](https://github.com/getsotto/sotto/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 39 | 1 | 2 |
+| [u-root/u-root](https://github.com/u-root/u-root/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 3.1k | 1 | 1 |
+| [graphistry/pygraphistry](https://github.com/graphistry/pygraphistry/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 2.6k | 1 | 1 |
+| [rokartur/rscode](https://github.com/rokartur/rscode/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 14k | 1 |  |
 | [evilmartians/lefthook](https://github.com/evilmartians/lefthook/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 9.1k | 1 |  |
+| [fleetdm/fleet](https://github.com/fleetdm/fleet/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 7.4k | 1 |  |
 | [version-fox/vfox](https://github.com/version-fox/vfox/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 4.0k | 1 |  |
 | [tslearn-team/tslearn](https://github.com/tslearn-team/tslearn/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 3.2k | 1 |  |
-| [u-root/u-root](https://github.com/u-root/u-root/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 3.1k | 1 |  |
-| [graphistry/pygraphistry](https://github.com/graphistry/pygraphistry/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 2.6k | 1 |  |
-| [vaibhav-kakde-in/mdhero](https://github.com/vaibhav-kakde-in/mdhero/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 441 | 1 |  |
-| [aunefyren/poenskelisten](https://github.com/aunefyren/poenskelisten/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 219 | 1 |  |
-| [memtomem/memtomem](https://github.com/memtomem/memtomem/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 26 | 1 |  |
+| [ekzhu/datasketch](https://github.com/ekzhu/datasketch/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 3.0k | 1 |  |
+| [zachowj/node-red-contrib-home-assistant-websocket](https://github.com/zachowj/node-red-contrib-home-assistant-websocket/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 604 | 1 |  |
+| [vaibhav-kakde-in/mdhero](https://github.com/vaibhav-kakde-in/mdhero/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 478 | 1 |  |
+| [aunefyren/poenskelisten](https://github.com/aunefyren/poenskelisten/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 221 | 1 |  |
+| [privateerproj/privateer-sdk](https://github.com/privateerproj/privateer-sdk/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 10 | 1 |  |
 | [soxoj/maigret](https://github.com/soxoj/maigret/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 42k |  | 1 |
+| [openbot-hub/openbot](https://github.com/openbot-hub/openbot/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 18k |  | 1 |
 | [FalkorDB/FalkorDB](https://github.com/FalkorDB/FalkorDB/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 11k |  | 1 |
-| [fleetdm/fleet](https://github.com/fleetdm/fleet/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 7.3k |  | 1 |
-| [iflytek/astron-rpa](https://github.com/iflytek/astron-rpa/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 5.3k |  | 1 |
+| [iflytek/astron-rpa](https://github.com/iflytek/astron-rpa/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 5.2k |  | 1 |
 | [ferdium/ferdium-app](https://github.com/ferdium/ferdium-app/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 4.9k |  | 1 |
+| [code-charity/youtube](https://github.com/code-charity/youtube/pulls?q=is%3Apr+author%3Aifaizk5) | JavaScript | 4.7k |  | 1 |
+| [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 1.5k |  | 1 |
 | [dsx-ai-factory/nvke](https://github.com/dsx-ai-factory/nvke/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 1.3k |  | 1 |
-| [percona/pmm](https://github.com/percona/pmm/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 1.1k |  | 1 |
+| [percona/pmm](https://github.com/percona/pmm/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 1.2k |  | 1 |
+| [egraphs-good/egglog](https://github.com/egraphs-good/egglog/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 927 |  | 1 |
+| [neul-labs/talent](https://github.com/neul-labs/talent/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 1 |  | 1 |
 
 [See every pull request on GitHub](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Aifaizk5%20-user%3Aifaizk5)
 
@@ -135,4 +154,4 @@
   and my <a href="https://faizkhan.tech/Faiz-Khan-Resume.pdf">résumé</a> has the details.
 </p>
 
-<sub>Open source numbers updated 2026-12-10. A GitHub Action in this repository refreshes them every two weeks (<code>scripts/render.mjs</code>).</sub>
+<sub>Open source numbers updated 2026-12-21. A GitHub Action in this repository refreshes them every two weeks (<code>scripts/render.mjs</code>).</sub>

@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-10",
-  "merged": 44,
-  "projects": 16,
+  "updated": "2026-12-21",
+  "merged": 127,
+  "projects": 31,
   "latest": [
     {
-      "repo": "suchnsuch/Tangent",
-      "number": 516,
-      "title": "Make the unit and integration tests pass on Windows",
-      "href": "https://github.com/suchnsuch/Tangent/pull/516",
-      "mergedAt": "2026-12-10"
+      "repo": "vavallee/bindery",
+      "number": 4567,
+      "title": "Refuse a staged restore with a write-ahead log beside it (#4550)",
+      "href": "https://github.com/vavallee/bindery/pull/4567",
+      "mergedAt": "2026-12-20"
     },
     {
-      "repo": "raven-clown/transponder",
-      "number": 341,
-      "title": "Label queue waits by how they ended",
-      "href": "https://github.com/raven-clown/transponder/pull/341",
-      "mergedAt": "2026-12-10"
+      "repo": "ekzhu/datasketch",
+      "number": 426,
+      "title": "Reject nonpositive sample size in WeightedMinHashGenerator",
+      "href": "https://github.com/ekzhu/datasketch/pull/426",
+      "mergedAt": "2026-12-20"
     },
     {
-      "repo": "raven-clown/transponder",
-      "number": 334,
-      "title": "GET /v1/models/{model} for the SDKs' models.retrieve",
-      "href": "https://github.com/raven-clown/transponder/pull/334",
-      "mergedAt": "2026-12-10"
+      "repo": "vavallee/bindery",
+      "number": 4545,
+      "title": "Keep Type and Status visible in the table at laptop widths (#4536)",
+      "href": "https://github.com/vavallee/bindery/pull/4545",
+      "mergedAt": "2026-12-20"
     },
     {
-      "repo": "Cloudinvoke/libunftp",
-      "number": 654,
-      "title": "Leave EPSV out of FEAT in pooled listener mode",
-      "href": "https://github.com/Cloudinvoke/libunftp/pull/654",
-      "mergedAt": "2026-12-10"
+      "repo": "stackshy/cloudemu",
+      "number": 1849,
+      "title": "Return queue URLs on the endpoint the client used",
+      "href": "https://github.com/stackshy/cloudemu/pull/1849",
+      "mergedAt": "2026-12-20"
     },
     {
-      "repo": "aunefyren/poenskelisten",
-      "number": 222,
-      "title": "Refuse password resets for single sign-on accounts",
-      "href": "https://github.com/aunefyren/poenskelisten/pull/222",
-      "mergedAt": "2026-12-09"
+      "repo": "Soneso/stellar-agent-wallet",
+      "number": 1166,
+      "title": "Treat only contract error 3000 as a missing context rule",
+      "href": "https://github.com/Soneso/stellar-agent-wallet/pull/1166",
+      "mergedAt": "2026-12-20"
     },
     {
-      "repo": "skudra-go/ant",
-      "number": 414,
-      "title": "Say to drop the table from a rename's new column name",
-      "href": "https://github.com/skudra-go/ant/pull/414",
-      "mergedAt": "2026-12-09"
+      "repo": "neul-labs/m9m",
+      "number": 41,
+      "title": "Build the MCP node tools' catalog from the engine",
+      "href": "https://github.com/neul-labs/m9m/pull/41",
+      "mergedAt": "2026-12-20"
     }
   ]
 }
