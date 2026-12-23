@@ -2,156 +2,145 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Faiz Khan, full-stack software engineer: builds products, fixes open source." src="assets/header-light.svg" width="100%">
+  <img alt="Faiz Khan, full-stack software engineer" src="assets/header-light.svg" width="100%">
 </picture>
 
-<h1>Hey, I'm Faiz 👋 a full-stack software engineer</h1>
-
-<p>
-  I build web products end to end: React and TypeScript on the front, Node.js, NestJS and PostgreSQL on the back,
-  and I like shipping them all the way to production. When I'm not building my own things, I'm fixing bugs in other
-  people's: <b>127 of my pull requests</b> have been merged into <b>31 open source projects</b> so far.
-  I'm based in Pakistan and <b>open to software engineering roles</b>.
+<p align="center">
+  I build web products end to end and fix bugs in open source.<br>
+  Based in Pakistan and <b>open to software engineering roles</b>.
 </p>
 
-<p>
-  <a href="https://faizkhan.tech/Faiz-Khan-Resume.pdf"><b>📄 Résumé</b></a> &nbsp;·&nbsp;
-  <a href="mailto:faizedu3@gmail.com">✉️ Email</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/faizk5">💼 LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://faizkhan.tech">🌐 faizkhan.tech</a>
+<p align="center">
+  <a href="https://faizkhan.tech">Portfolio</a> ·
+  <a href="https://faizkhan.tech/Faiz-Khan-Resume.pdf">Résumé</a> ·
+  <a href="https://www.linkedin.com/in/faizk5">LinkedIn</a> ·
+  <a href="mailto:faizedu3@gmail.com">Email</a>
 </p>
 
-<h2>🛠️ What I work with</h2>
-
-<table>
-  <tr><td><b>Languages</b></td><td>TypeScript, JavaScript, Python, Go, Rust, SQL</td></tr>
-  <tr><td><b>Frontend</b></td><td>React, Vite, GSAP, responsive HTML and CSS, Figma to code</td></tr>
-  <tr><td><b>Backend</b></td><td>Node.js, Express, NestJS, REST APIs, JWT auth, role-based access control, Swagger / OpenAPI</td></tr>
-  <tr><td><b>Data</b></td><td>PostgreSQL, Drizzle ORM, MongoDB</td></tr>
-  <tr><td><b>Testing and tooling</b></td><td>Vitest, Postman, Git, GitHub Actions, Vercel</td></tr>
-</table>
-
-<h2>⭐ Featured work</h2>
+## Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>SafeZone</h3>
-      <p>A smart incident reporting platform. I built its backend: secure REST APIs with JWT authentication and role-based access for incidents, users and roles, documented with Swagger.</p>
-      <p><sub><b>NestJS · TypeScript · PostgreSQL · Drizzle ORM · JWT · RBAC · Swagger</b></sub></p>
+      <a href="https://github.com/ifaizk5/GlassTab"><img src="https://raw.githubusercontent.com/ifaizk5/GlassTab/HEAD/brand/png/banner-readme-1600x400.png" alt="GlassTab" width="100%"></a>
+      <p><b><a href="https://github.com/ifaizk5/GlassTab">GlassTab</a></b><br>Float videos and websites over your game, controlled by hotkeys. A small Windows app.</p>
+      <p><sub>Rust · WebView2</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://faizkhan.tech">faizkhan.tech</a></h3>
-      <p>My portfolio site, with motion design in GSAP and a CI pipeline that checks every change before it ships.</p>
-      <p><sub><b>React · TypeScript · GSAP · CI</b></sub></p>
-      <p><a href="https://github.com/ifaizk5/portfolio">Source code</a> · <a href="https://faizkhan.tech">Live site</a></p>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifaizk5/inboxtruth/HEAD/brand/banner-dark.svg"><img src="https://raw.githubusercontent.com/ifaizk5/inboxtruth/HEAD/brand/banner-light.svg" alt="InboxTruth" width="100%"></picture>
+      <p><b><a href="https://github.com/ifaizk5/inboxtruth">InboxTruth</a></b><br>Check whether an email address exists without sending an email. Command line and desktop.</p>
+      <p><sub>Go</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><b><a href="https://faizkhan.tech">faizkhan.tech</a></b> · <a href="https://github.com/ifaizk5/portfolio">source</a><br>My portfolio, with motion design and a CI pipeline that checks every change.</p>
+      <p><sub>React · TypeScript · GSAP</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><b>SafeZone</b><br>Incident reporting platform. I built its backend: REST APIs with JWT auth and role-based access.</p>
+      <p><sub>NestJS · PostgreSQL · Drizzle ORM</sub></p>
     </td>
   </tr>
 </table>
 
-<p>
-  Also built: <a href="https://github.com/ifaizk5/faiz-khan-mern-10pshine">Noteify</a> (MERN notes app) ·
-  <a href="https://btbt.vercel.app">btbt store</a> (MERN storefront) ·
-  <a href="https://github.com/ifaizk5/E-portfolio-generator-dev-">E-Portfolio Generator</a> (React app that exports a portfolio as HTML)
-</p>
+## Open source
 
-<h2>🌍 Open source</h2>
-
-<p>
-  I pick real bugs in projects I use, reproduce them, fix them with the smallest change that works and add a test that
-  proves it. Maintainers have merged <b>127 pull requests</b> from me into <b>31 projects</b>
-  with <b>81k GitHub stars</b> between them, and <b>97%</b> of my decided pull requests were merged.
-</p>
+**142** pull requests merged into **38** projects with **135k** stars between them. **97%** of my decided pull requests were merged.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg">
-  <img alt="Open source: 127 pull requests merged into 31 projects with 81k stars between them. Most merged: stellar-agent-wallet (17), rust-anything (15), libunftp (11), memtomem (10), oshi (8)." src="assets/oss-light.svg" width="100%">
+  <img alt="Merged pull requests by project: stellar-agent-wallet 20, rust-anything 15, libunftp 11, memtomem 10, oshi 8, m9m 7." src="assets/oss-light.svg" width="100%">
 </picture>
 
-**Latest merged pull requests**
+**Recently merged**
 
-- **vavallee/bindery** [#4567](https://github.com/vavallee/bindery/pull/4567) fix(db): refuse a staged restore with a write-ahead log beside it (#4…
-- **ekzhu/datasketch** [#426](https://github.com/ekzhu/datasketch/pull/426) Reject nonpositive sample size in WeightedMinHashGenerator
-- **vavallee/bindery** [#4545](https://github.com/vavallee/bindery/pull/4545) fix(books): keep Type and Status visible in the table at laptop width…
-- **stackshy/cloudemu** [#1849](https://github.com/stackshy/cloudemu/pull/1849) fix(aws-sqs): return queue URLs on the endpoint the client used
-- **Soneso/stellar-agent-wallet** [#1166](https://github.com/Soneso/stellar-agent-wallet/pull/1166) Treat only contract error 3000 as a missing context rule
+- [Soneso/stellar-agent-wallet#1233](https://github.com/Soneso/stellar-agent-wallet/pull/1233) Check the Windows store in the platform keyring test
+- [liquidmetal-dev/flintlock#1479](https://github.com/liquidmetal-dev/flintlock/pull/1479) Read hyphenated flags from FLINTLOCKD_* env vars
+- [soxoj/maigret#3553](https://github.com/soxoj/maigret/pull/3553) Write data.json with LF newlines on every OS
 
 <details>
-<summary><b>Every project I've contributed to (42)</b></summary>
+<summary>All 50 projects</summary>
 
 | Project | Language | ★ | Merged | In review |
 |:--|:--|--:|--:|--:|
-| [Soneso/stellar-agent-wallet](https://github.com/Soneso/stellar-agent-wallet/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 9 | 17 |  |
+| [Soneso/stellar-agent-wallet](https://github.com/Soneso/stellar-agent-wallet/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 9 | 20 |  |
 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 18k | 15 |  |
-| [Cloudinvoke/libunftp](https://github.com/Cloudinvoke/libunftp/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 221 | 11 |  |
+| [Cloudinvoke/libunftp](https://github.com/Cloudinvoke/libunftp/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 222 | 11 |  |
 | [memtomem/memtomem](https://github.com/memtomem/memtomem/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 26 | 10 |  |
 | [oshi/oshi](https://github.com/oshi/oshi/pulls?q=is%3Apr+author%3Aifaizk5) | Java | 5.3k | 8 |  |
-| [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 4.5k | 7 |  |
-| [vavallee/bindery](https://github.com/vavallee/bindery/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 644 | 7 |  |
-| [neul-labs/m9m](https://github.com/neul-labs/m9m/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 33 | 6 |  |
-| [l0ng-ai/java-analyzer](https://github.com/l0ng-ai/java-analyzer/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 83 | 5 |  |
+| [neul-labs/m9m](https://github.com/neul-labs/m9m/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 33 | 7 | 6 |
+| [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 4.6k | 7 |  |
+| [vavallee/bindery](https://github.com/vavallee/bindery/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 645 | 7 |  |
+| [Kitware/vtk-js](https://github.com/Kitware/vtk-js/pulls?q=is%3Apr+author%3Aifaizk5) | JavaScript | 1.6k | 5 | 1 |
+| [l0ng-ai/java-analyzer](https://github.com/l0ng-ai/java-analyzer/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 92 | 5 |  |
 | [raven-clown/transponder](https://github.com/raven-clown/transponder/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 9 | 5 |  |
-| [skudra-go/ant](https://github.com/skudra-go/ant/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 153 | 4 |  |
-| [Kitware/vtk-js](https://github.com/Kitware/vtk-js/pulls?q=is%3Apr+author%3Aifaizk5) | JavaScript | 1.6k | 3 | 3 |
-| [oasdiff/oasdiff](https://github.com/oasdiff/oasdiff/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 1.5k | 3 | 2 |
-| [getsotto/sotto-access](https://github.com/getsotto/sotto-access/pulls?q=is%3Apr+author%3Aifaizk5) | Java | 11 | 3 | 1 |
-| [OpsiMate/OpsiMate](https://github.com/OpsiMate/OpsiMate/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 319 | 3 |  |
+| [oasdiff/oasdiff](https://github.com/oasdiff/oasdiff/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 1.5k | 4 | 1 |
+| [skudra-go/ant](https://github.com/skudra-go/ant/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 154 | 4 |  |
+| [getsotto/sotto-access](https://github.com/getsotto/sotto-access/pulls?q=is%3Apr+author%3Aifaizk5) | Java | 10 | 3 | 1 |
+| [OpsiMate/OpsiMate](https://github.com/OpsiMate/OpsiMate/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 322 | 3 |  |
 | [prapaa-ai/agav](https://github.com/prapaa-ai/agav/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 211 | 3 |  |
-| [stackshy/cloudemu](https://github.com/stackshy/cloudemu/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 235 | 2 | 2 |
+| [stackshy/cloudemu](https://github.com/stackshy/cloudemu/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 236 | 2 | 2 |
+| [graphistry/pygraphistry](https://github.com/graphistry/pygraphistry/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 2.6k | 2 |  |
 | [suchnsuch/Tangent](https://github.com/suchnsuch/Tangent/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 596 | 2 |  |
 | [getsotto/sotto](https://github.com/getsotto/sotto/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 39 | 1 | 2 |
 | [u-root/u-root](https://github.com/u-root/u-root/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 3.1k | 1 | 1 |
-| [graphistry/pygraphistry](https://github.com/graphistry/pygraphistry/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 2.6k | 1 | 1 |
-| [rokartur/rscode](https://github.com/rokartur/rscode/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 14k | 1 |  |
+| [soxoj/maigret](https://github.com/soxoj/maigret/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 42k | 1 |  |
+| [rokartur/rscode](https://github.com/rokartur/rscode/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 15k | 1 |  |
 | [evilmartians/lefthook](https://github.com/evilmartians/lefthook/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 9.1k | 1 |  |
 | [fleetdm/fleet](https://github.com/fleetdm/fleet/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 7.4k | 1 |  |
+| [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 6.2k | 1 |  |
 | [version-fox/vfox](https://github.com/version-fox/vfox/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 4.0k | 1 |  |
 | [tslearn-team/tslearn](https://github.com/tslearn-team/tslearn/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 3.2k | 1 |  |
 | [ekzhu/datasketch](https://github.com/ekzhu/datasketch/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 3.0k | 1 |  |
+| [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 1.5k | 1 |  |
+| [openng-org/optimus-ui](https://github.com/openng-org/optimus-ui/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 873 | 1 |  |
+| [lucid-softworks/lumen](https://github.com/lucid-softworks/lumen/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 616 | 1 |  |
 | [zachowj/node-red-contrib-home-assistant-websocket](https://github.com/zachowj/node-red-contrib-home-assistant-websocket/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 604 | 1 |  |
-| [vaibhav-kakde-in/mdhero](https://github.com/vaibhav-kakde-in/mdhero/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 478 | 1 |  |
-| [aunefyren/poenskelisten](https://github.com/aunefyren/poenskelisten/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 221 | 1 |  |
+| [vaibhav-kakde-in/mdhero](https://github.com/vaibhav-kakde-in/mdhero/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 481 | 1 |  |
+| [mhostetter/galois](https://github.com/mhostetter/galois/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 473 | 1 |  |
+| [aunefyren/poenskelisten](https://github.com/aunefyren/poenskelisten/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 220 | 1 |  |
 | [privateerproj/privateer-sdk](https://github.com/privateerproj/privateer-sdk/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 10 | 1 |  |
-| [soxoj/maigret](https://github.com/soxoj/maigret/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 42k |  | 1 |
-| [openbot-hub/openbot](https://github.com/openbot-hub/openbot/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 18k |  | 1 |
+| [neul-labs/talent](https://github.com/neul-labs/talent/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 1 | 1 |  |
+| [oxigraph/oxigraph](https://github.com/oxigraph/oxigraph/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 2.1k |  | 2 |
+| [openbot-hub/openbot](https://github.com/openbot-hub/openbot/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 19k |  | 1 |
+| [janeczku/calibre-web](https://github.com/janeczku/calibre-web/pulls?q=is%3Apr+author%3Aifaizk5) | Fluent | 19k |  | 1 |
+| [semaphoreui/semaphore](https://github.com/semaphoreui/semaphore/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 15k |  | 1 |
 | [FalkorDB/FalkorDB](https://github.com/FalkorDB/FalkorDB/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 11k |  | 1 |
 | [iflytek/astron-rpa](https://github.com/iflytek/astron-rpa/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 5.2k |  | 1 |
 | [ferdium/ferdium-app](https://github.com/ferdium/ferdium-app/pulls?q=is%3Apr+author%3Aifaizk5) | TypeScript | 4.9k |  | 1 |
 | [code-charity/youtube](https://github.com/code-charity/youtube/pulls?q=is%3Apr+author%3Aifaizk5) | JavaScript | 4.7k |  | 1 |
-| [liquidmetal-dev/flintlock](https://github.com/liquidmetal-dev/flintlock/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 1.5k |  | 1 |
+| [snakemake/snakemake](https://github.com/snakemake/snakemake/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 2.9k |  | 1 |
 | [dsx-ai-factory/nvke](https://github.com/dsx-ai-factory/nvke/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 1.3k |  | 1 |
 | [percona/pmm](https://github.com/percona/pmm/pulls?q=is%3Apr+author%3Aifaizk5) | Go | 1.2k |  | 1 |
-| [egraphs-good/egglog](https://github.com/egraphs-good/egglog/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 927 |  | 1 |
-| [neul-labs/talent](https://github.com/neul-labs/talent/pulls?q=is%3Apr+author%3Aifaizk5) | Python | 1 |  | 1 |
+| [egraphs-good/egglog](https://github.com/egraphs-good/egglog/pulls?q=is%3Apr+author%3Aifaizk5) | Rust | 930 |  | 1 |
 
 [See every pull request on GitHub](https://github.com/search?type=pullrequests&q=is%3Apr%20author%3Aifaizk5%20-user%3Aifaizk5)
 
 </details>
 
-<h2>💼 Experience</h2>
+## Stack
 
-<ul>
-  <li><b>ZETSOL Technologies</b>, backend trainee engineer: built 15+ REST API endpoints in NestJS, PostgreSQL and Drizzle ORM</li>
-  <li><b>10Pearls</b>, MERN intern: shipped 8+ features with 83% test coverage</li>
-  <li><b>Grands Digital</b>, web development intern: built 6+ responsive pages</li>
-  <li><b>BS Software Engineering</b>, SZABIST, 2026</li>
-</ul>
+**Languages** · TypeScript, JavaScript, Python, Go, Rust, SQL<br>
+**Frontend** · React, Vite, GSAP, HTML and CSS, Figma to code<br>
+**Backend** · Node.js, Express, NestJS, REST, JWT, role-based access, OpenAPI<br>
+**Data and tooling** · PostgreSQL, Drizzle ORM, MongoDB, Vitest, GitHub Actions, Vercel
 
-<h2>🎓 Research and certifications</h2>
+## Experience
 
-<ul>
-  <li>Published research on Mixed Reality Compositing on Meta Quest 3</li>
-  <li>IT Officer, IEEE SZABIST</li>
-  <li>Aspire Leaders Program</li>
-  <li>18 certifications, including Stanford Online machine learning and courses from Meta, Google and the Linux Foundation</li>
-</ul>
+- **ZETSOL Technologies**, backend trainee engineer: built 15+ REST API endpoints in NestJS, PostgreSQL and Drizzle ORM
+- **10Pearls**, MERN intern: shipped 8+ features with 83% test coverage
+- **Grands Digital**, web development intern: built 6+ responsive pages
+- **BS Software Engineering**, SZABIST, 2026
 
-<h2>🤝 Let's work together</h2>
+<details>
+<summary>Research and certifications</summary>
 
-<p>
-  Hiring for a software engineering role, frontend, backend or full-stack? I'd love to hear about it.
-  The fastest way to reach me is <a href="mailto:faizedu3@gmail.com"><b>email</b></a> or <a href="https://www.linkedin.com/in/faizk5"><b>LinkedIn</b></a>,
-  and my <a href="https://faizkhan.tech/Faiz-Khan-Resume.pdf">résumé</a> has the details.
-</p>
+- Published research on Mixed Reality Compositing on Meta Quest 3
+- IT Officer, IEEE SZABIST
+- Aspire Leaders Program
+- 18 certifications, including Stanford Online machine learning and courses from Meta, Google and the Linux Foundation
 
-<sub>Open source numbers updated 2026-12-21. A GitHub Action in this repository refreshes them every two weeks (<code>scripts/render.mjs</code>).</sub>
+</details>
+
+<sub>Open source numbers updated 2026-12-23, refreshed every two weeks by <code>scripts/render.mjs</code>.</sub>

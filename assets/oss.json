@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-21",
-  "merged": 127,
-  "projects": 31,
+  "updated": "2026-12-23",
+  "merged": 142,
+  "projects": 38,
   "latest": [
     {
-      "repo": "vavallee/bindery",
-      "number": 4567,
-      "title": "Refuse a staged restore with a write-ahead log beside it (#4550)",
-      "href": "https://github.com/vavallee/bindery/pull/4567",
-      "mergedAt": "2026-12-20"
-    },
-    {
-      "repo": "ekzhu/datasketch",
-      "number": 426,
-      "title": "Reject nonpositive sample size in WeightedMinHashGenerator",
-      "href": "https://github.com/ekzhu/datasketch/pull/426",
-      "mergedAt": "2026-12-20"
-    },
-    {
-      "repo": "vavallee/bindery",
-      "number": 4545,
-      "title": "Keep Type and Status visible in the table at laptop widths (#4536)",
-      "href": "https://github.com/vavallee/bindery/pull/4545",
-      "mergedAt": "2026-12-20"
-    },
-    {
-      "repo": "stackshy/cloudemu",
-      "number": 1849,
-      "title": "Return queue URLs on the endpoint the client used",
-      "href": "https://github.com/stackshy/cloudemu/pull/1849",
-      "mergedAt": "2026-12-20"
-    },
-    {
       "repo": "Soneso/stellar-agent-wallet",
-      "number": 1166,
-      "title": "Treat only contract error 3000 as a missing context rule",
-      "href": "https://github.com/Soneso/stellar-agent-wallet/pull/1166",
-      "mergedAt": "2026-12-20"
+      "number": 1233,
+      "title": "Check the Windows store in the platform keyring test",
+      "href": "https://github.com/Soneso/stellar-agent-wallet/pull/1233",
+      "mergedAt": "2026-12-23"
+    },
+    {
+      "repo": "liquidmetal-dev/flintlock",
+      "number": 1479,
+      "title": "Read hyphenated flags from FLINTLOCKD_* env vars",
+      "href": "https://github.com/liquidmetal-dev/flintlock/pull/1479",
+      "mergedAt": "2026-12-23"
+    },
+    {
+      "repo": "soxoj/maigret",
+      "number": 3553,
+      "title": "Write data.json with LF newlines on every OS",
+      "href": "https://github.com/soxoj/maigret/pull/3553",
+      "mergedAt": "2026-12-23"
     },
     {
       "repo": "neul-labs/m9m",
-      "number": 41,
-      "title": "Build the MCP node tools' catalog from the engine",
-      "href": "https://github.com/neul-labs/m9m/pull/41",
-      "mergedAt": "2026-12-20"
+      "number": 88,
+      "title": "Stop caching expression results, so items keep their own values",
+      "href": "https://github.com/neul-labs/m9m/pull/88",
+      "mergedAt": "2026-12-23"
+    },
+    {
+      "repo": "grapedjuice/ytm-rs",
+      "number": 1275,
+      "title": "Recently played: add a Shuffle button",
+      "href": "https://github.com/grapedjuice/ytm-rs/pull/1275",
+      "mergedAt": "2026-12-23"
+    },
+    {
+      "repo": "lucid-softworks/lumen",
+      "number": 808,
+      "title": "Make Object.hasOwn use the full own-property lookup",
+      "href": "https://github.com/lucid-softworks/lumen/pull/808",
+      "mergedAt": "2026-12-23"
     }
   ]
 }
